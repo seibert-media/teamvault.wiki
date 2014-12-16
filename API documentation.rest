@@ -9,7 +9,7 @@ API calls
 #########
 
 Secrets
-+++++++
+=======
 
 "Secret" is an umbrella term for describing passwords, files and credit card information stored in TeamVault.
 
