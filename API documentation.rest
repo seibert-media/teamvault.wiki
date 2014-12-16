@@ -1,14 +1,20 @@
-# Introduction
+.. contents::
+
+Introduction
+############
 
 TeamVault features a complete REST API using JSON. Authentication is using the normal usernames and passwords used for logging into the web application.
 
-# API calls
+API calls
+#########
 
-## Secrets
+Secrets
++++++++
 
 "Secret" is an umbrella term for describing passwords, files and credit card information stored in TeamVault.
 
-### Create a new Secret
+Create a new Secret
+-------------------
 
 `curl -H "Content-Type: application/json" -X POST --data "@secret_create.json" -u user:pass https:/example.com/api/secrets/`
 
