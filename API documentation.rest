@@ -8,6 +8,8 @@ TeamVault features a complete REST API using JSON. Authentication is using the n
 API calls
 #########
 
+This is a listing of all supported API objects and their operations.
+
 Secrets
 =======
 
@@ -16,7 +18,7 @@ Secrets
 Create a new Secret
 -------------------
 
-`curl -H "Content-Type: application/json" -X POST --data "@secret_create.json" -u user:pass https:/example.com/api/secrets/`
+``curl -H "Content-Type: application/json" -X POST --data "@secret_create.json" -u user:pass https:/example.com/api/secrets/``
 
 **secret_create.json**:
 ```json
