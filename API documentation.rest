@@ -5,6 +5,8 @@ Introduction
 
 TeamVault features a complete REST API using JSON. Authentication is using the normal usernames and passwords used for logging into the web application.
 
+NOTE: The API is also web-browsable by logging in normally and going to https://example.com/api/secrets/
+
 API calls
 #########
 
