@@ -51,6 +51,22 @@ or
 	"filename": "secret.jpg"
 }
 ```
+or
+**secret_create_cc.json**:
+```json
+{
+    "allowed_users": [
+	"trehn"
+    ],
+    "name": "My new secret",
+    "holder": "Card holder name",
+    "number": "1234 5678 9012 3456",
+    "expiration_month": "04",
+    "expiration_year": "2029",
+    "security_code": "123",
+    "password": "optional for 3D-Secure etc."
+}
+```
 
 **Reponse** (HTTP 201):
 
