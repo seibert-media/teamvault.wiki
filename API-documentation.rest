@@ -75,6 +75,13 @@ List all secrets
 
 ``curl -u user:pass https://example.com/api/secrets/``
 
+Search secrets
+--------------
+
+Search will find and prefer partial string matches in secret names (so it is suitable for search-as-you-type), but also consider descriptions, usernames and filenames using a full text search.
+
+``curl -u user:pass https://example.com/api/secrets/?search=foo``
+
 Get a single secret
 -------------------
 
